@@ -1,0 +1,93 @@
+{
+  "mcpServers": {
+    "figma": {
+      "command": "/Users/namdo/.nvm/versions/node/v22.21.1/bin/npx",
+      "args": [
+        "-y",
+        "figma-developer-mcp",
+        "--figma-api-key=YOUR_FIGMA_API_KEY",
+        "--stdio"
+      ],
+      "env": {}
+    },
+    "antigravity-sub-agent": {
+      "command": "/Users/namdo/.nvm/versions/node/v22.21.1/bin/node",
+      "args": [
+        "/Users/namdo/.gemini/antigravity/antigravity-sub-agent-mcp/index.js"
+      ]
+    },
+    "context7": {
+      "command": "/Users/namdo/.nvm/versions/node/v22.21.1/bin/npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp@latest"
+      ]
+    },
+    "chrome-devtools": {
+      "command": "/Users/namdo/.nvm/versions/node/v22.21.1/bin/npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ]
+    },
+    "playwright": {
+      "command": "/Users/namdo/.nvm/versions/node/v22.21.1/bin/npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--headless"
+      ]
+    },
+    "mcp-server-docker": {
+      "command": "/Users/namdo/.local/bin/uvx",
+      "args": [
+        "mcp-server-docker"
+      ]
+    },
+    "aws": {
+      "command": "/Users/namdo/.local/bin/uvx",
+      "args": [
+        "awslabs.core-mcp-server@latest"
+      ],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR"
+      }
+    },
+    "db-mcp": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "--entrypoint",
+        "/app/server",
+        "freepeak/db-mcp-server:latest",
+        "-t",
+        "stdio"
+      ]
+    },
+    "stripe": {
+      "command": "/Users/namdo/.nvm/versions/node/v22.21.1/bin/npx",
+      "args": [
+        "-y",
+        "@stripe/mcp",
+        "--api-key=YOUR_STRIPE_SECRET_KEY"
+      ]
+    },
+    "magic-mcp": {
+      "command": "/Users/namdo/.nvm/versions/node/v22.21.1/bin/npx",
+      "args": [
+        "-y",
+        "@21st-dev/magic@latest",
+        "API_KEY=\"YOUR_21ST_DEV_API_KEY\""
+      ]
+    },
+    "deepwiki": {
+      "command": "/Users/namdo/.nvm/versions/node/v22.21.1/bin/npx",
+      "args": [
+        "-y",
+        "deepwiki-mcp@latest"
+      ]
+    }
+  }
+}
